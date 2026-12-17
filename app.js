@@ -23,7 +23,7 @@ const productos = [
   { "id": 87, "nombre": "Mani Repelado Tostado", "categoria": "frutos secos", "precio": 10000, "imagen": "img/mani.jpg",
     pesoVariable: true, sinStock: false },
   { "id": 88, "nombre": "Mani con cascara", "categoria": "frutos secos", "precio": 12000, "imagen": "img/mani_cascara.jpg",
-    pesoVariable: true, sinStock: false },
+    pesoVariable: true, sinStock: true },
   { "id": 92, "nombre": "Pasas de Uva Morocha", "categoria": "frutos secos", "precio": 16000, "imagen": "img/pasa-negra.jpg",
     pesoVariable: true, sinStock: false },
   { "id": 106, "nombre": "Pasta de mani", "categoria": "frutos secos", "precio": 3200, "imagen": "img/pasta-mani.jpg", pesoVariable: false, sinStock: false },
